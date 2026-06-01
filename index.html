@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengumuman Kelulusan SDS Fajar Indah</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <img src="logo.png" alt="Logo Sekolah" class="logo">
+
+            <h1>SDS Fajar Indah</h1>
+
+            <h2>Pengumuman Kelulusan</h2>
+
+            <p>Tahun Pelajaran 2025/2026</p>
+
+        </div>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="nisn"
+                placeholder="Masukkan NISN">
+
+
+            <button onclick="cekKelulusan()">
+                Lihat Hasil Kelulusan
+            </button>
+
+        </div>
+
+        <div id="hasil"></div>
+
+        <footer>
+            SDS Fajar Indah © 2026
+            <br>
+            Sistem Informasi Pengumuman Kelulusan
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

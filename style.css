@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(
+        135deg,
+        #5b0f1a,
+        #7a1f2a,
+        #9f2335
+    );
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+}
+
+.header{
+    text-align:center;
+    color:white;
+    margin-bottom:25px;
+}
+
+.logo{
+    width:170px;
+    height:170px;
+    object-fit:contain;
+    margin-bottom:15px;
+}
+
+.header h1{
+    font-size:40px;
+    margin-bottom:5px;
+}
+
+.header h2{
+    font-size:26px;
+    font-weight:500;
+}
+
+.header p{
+    margin-top:8px;
+}
+
+.search-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+.search-box input{
+    width:100%;
+    padding:15px;
+    margin-bottom:12px;
+    border:2px solid #ddd;
+    border-radius:12px;
+    font-size:16px;
+}
+
+.search-box button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#7a1f2a;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.search-box button:hover{
+    background:#5b0f1a;
+}
+
+.hasil-card{
+    margin-top:25px;
+    background:white;
+    border-top:8px solid #7a1f2a;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    animation:fadeIn .5s ease;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.hasil-card h2{
+    margin-bottom:15px;
+}
+
+.hasil-card p{
+    margin:8px 0;
+}
+
+.status-lulus{
+    color:#198754;
+    font-size:32px;
+    font-weight:bold;
+    margin-top:15px;
+    animation:pulse 1.5s infinite;
+}
+
+.status-tidak{
+    color:#dc3545;
+    font-size:32px;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.download-btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#198754;
+    color:white;
+    text-decoration:none;
+    padding:12px 24px;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    color:white;
+    margin-top:25px;
+    font-size:14px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.08);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
